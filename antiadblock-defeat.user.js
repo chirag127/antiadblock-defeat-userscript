@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anti-AdBlock Defeat
 // @namespace    https://github.com/chirag127
-// @version      1.0.0
+// @version      1.0.1
 // @description  Neutralizes "turn off your adblocker" warnings by injecting bait globals and removing blocking overlays. Runs at document-start so it lands before the site's anti-adblock check. No UI floater — settings open from the right-click context menu only.
 // @author       chirag127
 // @license      MIT
@@ -9,6 +9,10 @@
 // @grant        none
 // @run-at       document-start
 // @noframes
+// @homepageURL  https://github.com/chirag127/antiadblock-defeat-userscript
+// @supportURL   https://github.com/chirag127/antiadblock-defeat-userscript/issues
+// @updateURL    https://raw.githubusercontent.com/chirag127/antiadblock-defeat-userscript/main/antiadblock-defeat.user.js
+// @downloadURL  https://raw.githubusercontent.com/chirag127/antiadblock-defeat-userscript/main/antiadblock-defeat.user.js
 // ==/UserScript==
 
 (function () {

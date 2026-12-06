@@ -11,7 +11,7 @@ open from the **right-click context menu** only.
 
 ## Install
 
-[Install antiadblock-defeat-userscript.user.js](https://github.com/chirag127/antiadblock-defeat-userscript/raw/main/antiadblock-defeat-userscript.user.js)
+[Install antiadblock-defeat.user.js](https://github.com/chirag127/antiadblock-defeat-userscript/raw/main/antiadblock-defeat.user.js)
 
 ## Use
 

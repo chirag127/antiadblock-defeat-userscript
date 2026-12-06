@@ -1,6 +1,6 @@
 # AGENTS.md - antiadblock-defeat-userscript
 
-Single-file userscript. `antiadblock-defeat-userscript.user.js` at repo root IS the product.
+Single-file userscript. `antiadblock-defeat.user.js` at repo root IS the product.
 No build, no deps, `@grant none`, `@run-at document-start`.
 
 ## Method
@@ -29,7 +29,7 @@ Shared guide: https://github.com/chirag127/userscript-install-guide
 
 ## Test
 
-`sctl install ./antiadblock-defeat-userscript.user.js`, open a page that shows an adblock
+`sctl install ./antiadblock-defeat.user.js`, open a page that shows an adblock
 warning, right-click, confirm the overlay is gone and the bait globals are present
 (`window.adblock` returns a function).
 
