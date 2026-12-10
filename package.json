@@ -1,0 +1,14 @@
+{
+  "name": "antiadblock-defeat-userscript",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check antiadblock-defeat.user.js",
+    "test": "node --check antiadblock-defeat.user.js && node --test \"tests/*.test.mjs\""
+  },
+  "devDependencies": {
+    "jsdom": "^27.4.0"
+  }
+}
