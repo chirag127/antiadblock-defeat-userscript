@@ -7,6 +7,6 @@ license: MIT
 
 # antiadblock-defeat
 
-- [architecture](architecture.md) - how the single-file script works
-- [commands](commands.md) - check, install and manual test
-- [decisions](decisions.md) - grant, run-at and UI choices
+* [architecture](architecture.md) - Structure and runtime flow of antiadblock-defeat.user.js.
+* [commands](commands.md) - Commands to check, install and test the userscript.
+* [decisions](decisions.md) - Design decisions evident in the code and AGENTS.md.
